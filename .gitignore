@@ -1,0 +1,11 @@
+# Ignore dataset & large files
+datasets/
+*.npy
+*.h5
+*.keras
+
+# Ignore cache & temp files
+__pycache__/
+*.log
+*.tmp
+*.ipynb_checkpoints/
